@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Betelhem Hailu — Front-end Developer and Computer Science student.">
+  <title>Betelhem Hailu | Front-end Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/projects-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span>~/</span>betelhem</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Toggle color theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1>Betelhem Hailu</h1>
+        <p class="hero-role">Front-end Developer</p>
+        <p class="hero-description">Third-year computer science student who enjoys turning ideas into clean, fast and friendly interfaces.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Projects</a>
+          <a class="button button-secondary" href="assets/CV.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>
+            CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section container" id="about">
+      <p class="eyebrow section-index">01 / About</p>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2>Third-year computer science student.</h2>
+          <p>I focus on front-end development: building responsive layouts, reusable components and interfaces that feel simple to use on any screen.</p>
+        </div>
+        <div class="skills">
+          <p class="skills-heading">Frontend Development</p>
+          <div class="skills-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">TypeScript</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Tailwind CSS</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">Figma</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section container" id="projects">
+      <div class="section-heading-row">
+        <p class="eyebrow section-index">02 / Projects</p>
+        <h2>Selected work</h2>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="contact section container" id="contact">
+      <p class="eyebrow section-index">03 / Contact</p>
+      <h2>Let's work together</h2>
+      <p class="contact-intro">Open to internships, collaborations and front-end projects. The quickest way to reach me is by email.</p>
+      <div class="contact-grid">
+        <a class="contact-card contact-card-accent" href="mailto:betelhemhailu28@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          <span><small>Email</small><strong>betelhemhailu28@gmail.com</strong></span>
+        </a>
+        <a class="contact-card" href="https://github.com/betelhem-t27" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <span><small>GitHub</small><strong>github.com/betelhem-t27</strong></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Betelhem Hailu</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
